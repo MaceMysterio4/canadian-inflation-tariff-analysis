@@ -1,0 +1,5 @@
+Methodology
+
+This project uses monthly Consumer Price Index (CPI) data obtained from Statistics Canada covering January 2023 through May 2026. The data were imported into R using RStudio and cleaned by selecting the relevant CPI categories and converting the date variable into a usable date format.
+
+Year-over-year inflation rates were calculated by comparing each month's CPI with the CPI from the same month one year earlier. Descriptive statistics, time-series visualizations, and boxplots were used to compare inflation before and after the 2025 Canada–U.S. tariff dispute. A Welch two-sample t-test was also performed to determine whether the average inflation rates differed significantly between the two periods.
